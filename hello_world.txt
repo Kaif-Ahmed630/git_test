@@ -1,0 +1,1 @@
+Hi! I am learning git and Web development with Odin.
